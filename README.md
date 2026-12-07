@@ -36,6 +36,10 @@
 
 Monarch API returns the British monarch who reigned in a given year. It is a Flask app that loads a CSV of reigns into a pandas Series indexed by year, and it was built as coursework in 2020 for deployment on Heroku. One route answers a year query with the monarch name as plain text.
 
+<p align="center">
+  <a href="https://github.com/mertkayacs/MonarchApi-Flask-Heroku/graphs/contributors"><img src="https://contrib.rocks/image?repo=mertkayacs/MonarchApi-Flask-Heroku" alt="Avatars of the people who contributed to Monarch API"></a>
+</p>
+
 ---
 
 ## Why Monarch API
